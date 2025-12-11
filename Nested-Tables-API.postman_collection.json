@@ -1,0 +1,268 @@
+{
+  "info": {
+    "name": "Nested Tables API",
+    "description": "Collection for Nested Tables API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "DataFolder",
+      "item": [
+        {
+          "name": "Get All DataFolders",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/DataFolders"
+          }
+        },
+        {
+          "name": "Get DataFolder by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/DataFolder?id=1"
+          }
+        },
+        {
+          "name": "Create DataFolder",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"My Data Folder\",\n  \"createDate\": \"2025-12-11T00:00:00Z\",\n  \"publishDate\": \"2025-12-11T00:00:00Z\"\n}"
+            },
+            "url": "{{base_url}}/DataFolder"
+          }
+        },
+        {
+          "name": "Update DataFolder",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Updated Data Folder\",\n  \"publishDate\": \"2025-12-12T00:00:00Z\"\n}"
+            },
+            "url": "{{base_url}}/DataFolder/1"
+          }
+        },
+        {
+          "name": "Delete DataFolder",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/DataFolder/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "DataFile",
+      "item": [
+        {
+          "name": "Get All DataFiles",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/DataFiles"
+          }
+        },
+        {
+          "name": "Get DataFile by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/DataFile?id=1"
+          }
+        },
+        {
+          "name": "Create DataFile",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"My Data File\",\n  \"createDate\": \"2025-12-11T00:00:00Z\",\n  \"dataFolder\": { \"id\": 1 }\n}"
+            },
+            "url": "{{base_url}}/DataFile"
+          }
+        },
+        {
+          "name": "Update DataFile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Updated Data File\"\n}"
+            },
+            "url": "{{base_url}}/DataFile/1"
+          }
+        },
+        {
+          "name": "Delete DataFile",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/DataFile/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "FileAttribute",
+      "item": [
+        {
+          "name": "Get All FileAttributes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/FileAttributes"
+          }
+        },
+        {
+          "name": "Get FileAttribute by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/FileAttribute?id=1"
+          }
+        },
+        {
+          "name": "Create FileAttribute",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"My Attribute\",\n  \"incude\": true,\n  \"required\": true,\n  \"dataFile\": { \"id\": 1 }\n}"
+            },
+            "url": "{{base_url}}/FileAttribute"
+          }
+        },
+        {
+          "name": "Update FileAttribute",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Updated Attribute\",\n  \"required\": false\n}"
+            },
+            "url": "{{base_url}}/FileAttribute/1"
+          }
+        },
+        {
+          "name": "Delete FileAttribute",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/FileAttribute/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AttributeFilter",
+      "item": [
+        {
+          "name": "Get All AttributeFilters",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/AttributeFilters"
+          }
+        },
+        {
+          "name": "Get AttributeFilter by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{base_url}}/AttributeFilter?id=1"
+          }
+        },
+        {
+          "name": "Create AttributeFilter",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"My Filter\",\n  \"description\": \"Filter description\",\n  \"parameters\": { \"key\": \"value\", \"condition\": \"equals\" },\n  \"fileAttribute\": { \"id\": 1 }\n}"
+            },
+            "url": "{{base_url}}/AttributeFilter"
+          }
+        },
+        {
+          "name": "Update AttributeFilter",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Updated Filter\",\n  \"description\": \"Updated description\",\n  \"parameters\": { \"key\": \"newvalue\" }\n}"
+            },
+            "url": "{{base_url}}/AttributeFilter/1"
+          }
+        },
+        {
+          "name": "Delete AttributeFilter",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": "{{base_url}}/AttributeFilter/1"
+          }
+        }
+      ]
+    }
+  ]
+}
