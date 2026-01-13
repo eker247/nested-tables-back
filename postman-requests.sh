@@ -71,7 +71,7 @@ curl -X POST "${BASE_URL}/FileAttribute" \
   -H "Content-Type: application/json" \
   -d '{
     "name": "My Attribute",
-    "incude": true,
+    "include": true,
     "required": true,
     "dataFile": { "id": 1 }
   }'

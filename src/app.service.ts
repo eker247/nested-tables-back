@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { DataFolder, DataFile, FileAttribute, AttributeFilter } from './model';
+import { AttributeFilter, DataFile, DataFolder, FileAttribute } from './model';
 
 @Injectable()
 export class AppService {

@@ -169,7 +169,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"name\": \"My Attribute\",\n  \"incude\": true,\n  \"required\": true,\n  \"dataFile\": { \"id\": 1 }\n}"
+              "raw": "{\n  \"name\": \"My Attribute\",\n  \"include\": true,\n  \"required\": true,\n  \"dataFile\": { \"id\": 1 }\n}"
             },
             "url": "{{base_url}}/FileAttribute"
           }

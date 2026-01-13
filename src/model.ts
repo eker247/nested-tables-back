@@ -51,7 +51,7 @@ export class FileAttribute {
   name: string;
   
   @Column()
-  incude: boolean;
+  include: boolean;
   
   @Column()
   required: boolean;

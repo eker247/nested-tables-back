@@ -4,14 +4,14 @@ import { DataFile, DataFolder, FileAttribute } from './model';
 
 @Controller()
 export class AppController {
-  constructor(private readonly appService: AppService) {}
+  constructor(private readonly appService: AppService) { }
 
   // DataFolder
   @Get('DataFolders')
   getDataFolders() {
     return this.appService.getDataFolders();
   }
-  
+
   @Get('DataFolder')
   getDataFolderById(@Query('id') id: number) {
     return this.appService.getDataFolderWithDetails(id);
@@ -76,6 +76,8 @@ export class AppController {
 
   @Put('FileAttribute/:id')
   updateFileAttribute(@Param('id') id: number, @Body() fileAttribute: Partial<FileAttribute>) {
+    delete fileAttribute.dataFile; // Prevent changing the associated DataFile
+    delete fileAttribute.attributeFilters; // Prevent changing the associated AttributeFilters
     return this.appService.updateFileAttribute(id, fileAttribute);
   }
 
